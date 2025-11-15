@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thay Đổi Màu Nền</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #d8c3b9; 
+            transition: background-color 0.5s ease;
+            font-family: Arial, sans-serif;
+        }
+
+        #colorInput {
+            padding: 10px 15px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            outline: none;
+            width: 200px;
+        }
+
+        #applyButton {
+            padding: 10px 15px;
+            font-size: 16px;
+            background-color: #3f5168; 
+            color: white;
+            border: none;
+            cursor: pointer;
+            outline: none;
+            transition: background-color 0.3s ease;
+        }
+
+        #applyButton:hover {
+            background-color: #5a7494;
+        }
+    </style>
+</head>
+<body>
+
+    <div>
+        <input type="text" id="colorInput" placeholder="Nhập màu">
+        <button id="applyButton" onclick="changeBackgroundColor()">Áp dụng</button>
+    </div>
+
+    <script src="./vd1_bt2_bai16.js"></script> 
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Duyệt và Sửa Nội Dung</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #d8c3b9; 
+            font-family: Arial, sans-serif;
+            color: #3f5168; 
+            text-align: center;
+        }
+
+        .text-container {
+            margin-bottom: 20px;
+        }
+
+        .text-to-modify {
+            font-size: 18px;
+            margin: 5px 0;
+        }
+
+        #editButton {
+            padding: 10px 20px;
+            font-size: 16px;
+            background-color: #3f5168;
+            color: white;
+            border: none;
+            cursor: pointer;
+            outline: none;
+            transition: background-color 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        #editButton:hover {
+            background-color: #5a7494;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="text-container">
+        <p class="text-to-modify">Đoạn 1</p>
+        <p class="text-to-modify">Đoạn 2</p>
+    </div>
+
+    <button id="editButton" onclick="modifyText()">Sửa văn bản</button>
+
+    <script src="./vd1_bt3_bai16.js"></script> 
+</body>
+</html>
